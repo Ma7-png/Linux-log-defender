@@ -1,4 +1,4 @@
-# 🛡️ Linux Log Deخfender: Automated SSH Mitigation Engine
+# 🛡️ Linux Log Defender: Automated SSH Mitigation Engine
 
 A lightweight, high-performance Python security tool designed for **SOC Automation** and **Host-Based Intrusion Prevention (HIPS)**. It parses Linux authentication logs (`/var/log/auth.log`), detects SSH Brute-Force patterns using Regular Expressions, and dynamically enforces Layer 3/4 packet filtering via the Linux Kernel Netfilter (`iptables`).
 
